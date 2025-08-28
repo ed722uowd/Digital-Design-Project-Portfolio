@@ -1,0 +1,15 @@
+[submodule "Design-Space-Explorer"]
+	path = Design-Space-Explorer
+	url = https://github.com/ed722uowd/Design-Space-Explorer.git
+[submodule "bist_verification_uvm"]
+	path = bist_verification_uvm
+	url = https://github.com/ed722uowd/bist_verification_uvm.git
+[submodule "FIFO-Design-and-Verification"]
+	path = FIFO-Design-and-Verification
+	url = https://github.com/ed722uowd/FIFO-Design-and-Verification.git
+[submodule "Shortest-Path-in-a-Circuit"]
+	path = Shortest-Path-in-a-Circuit
+	url = https://github.com/ed722uowd/Shortest-Path-in-a-Circuit.git
+[submodule "MIPS-32"]
+	path = MIPS-32
+	url = https://github.com/ed722uowd/MIPS-32.git
